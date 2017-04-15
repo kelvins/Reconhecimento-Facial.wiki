@@ -1,0 +1,1 @@
+Nesta wiki você encontrará uma documentação mais detalhada sobre os algoritmos desenvolvidos e disponibilizados neste repositório.
