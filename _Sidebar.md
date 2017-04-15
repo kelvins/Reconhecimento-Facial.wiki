@@ -1,1 +1,1 @@
-Utilize o menu acima para navegar entre as documentações dos algoritmos
+Utilize o menu **Pages** acima para navegar entre as páginas de documentação.
