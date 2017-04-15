@@ -1,1 +1,1 @@
-Eventuais dúvidas podem ser esclarecidas através do e-mail kelvinpfw@hotmail.com
+Qualquer dúvida entre em contato pelo e-mail kelvinpfw@hotmail.com
