@@ -1,1 +1,1 @@
-Utilize o menu **Pages** acima para navegar entre as páginas de documentação.
+Utilize o menu **Pages** acima para navegar entre as páginas da documentação.
