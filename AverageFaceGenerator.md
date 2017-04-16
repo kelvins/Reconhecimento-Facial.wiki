@@ -1,0 +1,1 @@
+[AverageFaceGenerator](https://github.com/kelvins/Reconhecimento-Facial/blob/master/Matlab/AverageFaceGenerator.m)
